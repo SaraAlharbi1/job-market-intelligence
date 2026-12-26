@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+secrets.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Databricks
+.databricks/
+
+# Local data
+data/raw/
+data/processed/
+
+# IDE
+.vscode/
+.idea/
